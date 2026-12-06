@@ -131,17 +131,6 @@ export default function Navbar() {
               })}
             </div>
 
-            {/* Availability Beacon */}
-            <div className="hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-full bg-zinc-100 dark:bg-white/[0.03] border border-zinc-200 dark:border-white/[0.07] text-[11px] font-mono text-zinc-600 dark:text-[#8A8A8A]">
-              <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
-              </span>
-              <span className="tracking-wider uppercase text-[10px] text-zinc-800 dark:text-zinc-300 font-medium">
-                AVAILABLE
-              </span>
-            </div>
-
             {/* Mobile Menu Trigger */}
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
@@ -212,14 +201,6 @@ export default function Navbar() {
                 >
                   {theme === "dark" ? <Sun size={18} className="text-amber-400" /> : <Moon size={18} className="text-sky-600" />}
                 </button>
-              </div>
-
-              <div className="flex items-center gap-2 text-xs font-mono text-zinc-600 dark:text-[#8A8A8A]">
-                <span className="relative flex h-2 w-2">
-                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
-                  <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
-                </span>
-                <span>AVAILABLE FOR OPPORTUNITIES</span>
               </div>
             </div>
           </motion.div>
