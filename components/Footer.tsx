@@ -57,7 +57,7 @@ export default function Footer() {
           <div className="md:col-span-6 flex flex-wrap md:justify-end gap-6 sm:gap-10">
             {/* Live IST clock */}
             <div className="flex flex-col gap-1">
-              <span className="text-[10px] font-mono uppercase tracking-widest text-zinc-400 dark:text-[#5A5A5A]">
+              <span className="text-[10px] font-mono uppercase tracking-widest text-zinc-500 dark:text-[#5A5A5A]">
                 LOCAL TIME (IST)
               </span>
               <span className="text-xs font-mono font-semibold text-zinc-950 dark:text-[#F5F5F5]">
@@ -67,7 +67,7 @@ export default function Footer() {
 
             {/* Availability Beacon */}
             <div className="flex flex-col gap-1">
-              <span className="text-[10px] font-mono uppercase tracking-widest text-zinc-400 dark:text-[#5A5A5A]">
+              <span className="text-[10px] font-mono uppercase tracking-widest text-zinc-500 dark:text-[#5A5A5A]">
                 SYSTEM STATUS
               </span>
               <div className="flex items-center gap-2 text-xs font-mono text-emerald-600 dark:text-emerald-400 font-medium">
@@ -107,7 +107,7 @@ export default function Footer() {
         </div>
 
         {/* Bottom Copyright & Tech Stack Mention */}
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] font-mono text-zinc-400 dark:text-[#5A5A5A]">
+        <div className="flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] font-mono text-zinc-500 dark:text-[#5A5A5A]">
           <div>
             © {new Date().getFullYear()} PRATEEK YADAV. ALL RIGHTS RESERVED.
           </div>

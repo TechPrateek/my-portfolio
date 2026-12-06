@@ -30,7 +30,7 @@ export default function Hero() {
     >
       {/* Background Radial Glow Spotlight */}
       <div
-        className="pointer-events-none absolute -top-40 left-1/2 -translate-x-1/2 w-[750px] h-[750px] rounded-full blur-[140px] opacity-35 dark:opacity-35 opacity-20"
+        className="pointer-events-none absolute -top-40 left-1/2 -translate-x-1/2 w-[750px] h-[750px] rounded-full blur-[140px] opacity-25 dark:opacity-35"
         style={{
           background: "radial-gradient(circle, rgba(56,189,248,0.18) 0%, rgba(255,255,255,0.03) 50%, transparent 80%)",
           transform: `translate(calc(-50% + ${mousePos.x * 1.5}px), ${mousePos.y * 1.5}px)`,
@@ -43,7 +43,7 @@ export default function Hero() {
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8, delay: 0.2, ease: LUXURY_EASE }}
-        className="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 border-b border-white/[0.08] dark:border-white/[0.08] border-black/10 pb-6 text-[11px] sm:text-xs font-mono text-[#8A8A8A] dark:text-[#8A8A8A] text-zinc-600"
+        className="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 border-b border-zinc-200 dark:border-white/[0.08] pb-6 text-[11px] sm:text-xs font-mono text-zinc-600 dark:text-[#8A8A8A]"
       >
         <div className="flex items-center gap-2">
           <MapPin size={13} className="text-sky-500" />
@@ -67,9 +67,9 @@ export default function Hero() {
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.3, ease: LUXURY_EASE }}
-            className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.04] dark:bg-white/[0.04] bg-black/[0.04] border border-white/[0.08] dark:border-white/[0.08] border-black/10 w-fit text-[11px] font-mono tracking-widest text-[#8A8A8A] dark:text-[#8A8A8A] text-zinc-600 uppercase"
+            className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-zinc-100 dark:bg-white/[0.04] border border-zinc-200 dark:border-white/[0.08] w-fit text-[11px] font-mono tracking-widest text-zinc-700 dark:text-[#8A8A8A] uppercase"
           >
-            <Sparkles size={12} className="text-sky-500" />
+            <Sparkles size={12} className="text-sky-600 dark:text-sky-500" />
             <span>ASPIRING SOFTWARE ENGINEER • B.TECH CS</span>
           </motion.div>
 
@@ -79,7 +79,7 @@ export default function Hero() {
               initial={{ opacity: 0, y: 40, filter: "blur(10px)" }}
               animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
               transition={{ duration: 0.9, delay: 0.35, ease: LUXURY_EASE }}
-              className="text-[14vw] sm:text-[11vw] lg:text-[7.5rem] font-bold text-[#F5F5F5] dark:text-[#F5F5F5] text-zinc-950"
+              className="text-[14vw] sm:text-[11vw] lg:text-[7.5rem] font-bold text-zinc-950 dark:text-[#F5F5F5]"
             >
               PRATEEK
             </motion.h1>
@@ -98,7 +98,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 25 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.6, ease: LUXURY_EASE }}
-            className="text-base sm:text-lg lg:text-xl text-[#8A8A8A] dark:text-[#8A8A8A] text-zinc-600 max-w-xl font-normal leading-relaxed tracking-tight"
+            className="text-base sm:text-lg lg:text-xl text-zinc-600 dark:text-[#8A8A8A] max-w-xl font-normal leading-relaxed tracking-tight"
           >
             I build thoughtful digital products, solve algorithmic problems, and turn complex ideas into useful, high-performance web platforms.
           </motion.p>
@@ -113,7 +113,7 @@ export default function Hero() {
             <MagneticButton
               asAnchor
               href="#projects"
-              className="group flex items-center gap-3 px-7 py-3.5 rounded-full dark:bg-[#F5F5F5] dark:text-[#080808] dark:hover:bg-white bg-zinc-950 text-white hover:bg-zinc-800 font-medium text-xs sm:text-sm tracking-wide uppercase transition-all shadow-[0_4px_20px_rgba(0,0,0,0.15)] cursor-pointer"
+              className="group flex items-center gap-3 px-7 py-3.5 rounded-full bg-zinc-950 text-white hover:bg-zinc-800 dark:bg-[#F5F5F5] dark:text-[#080808] dark:hover:bg-white font-medium text-xs sm:text-sm tracking-wide uppercase transition-all shadow-[0_4px_20px_rgba(0,0,0,0.15)] cursor-pointer"
             >
               <span>VIEW MY WORK</span>
               <ArrowUpRight size={16} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
@@ -122,10 +122,10 @@ export default function Hero() {
             <MagneticButton
               asAnchor
               href="#contact"
-              className="group flex items-center gap-3 px-7 py-3.5 rounded-full dark:bg-white/[0.04] dark:text-[#F5F5F5] dark:border-white/10 dark:hover:bg-white/[0.08] bg-black/[0.04] text-zinc-900 border border-black/10 hover:bg-black/[0.08] font-medium text-xs sm:text-sm tracking-wide uppercase transition-all cursor-pointer"
+              className="group flex items-center gap-3 px-7 py-3.5 rounded-full bg-zinc-100 text-zinc-900 border border-zinc-300 hover:bg-zinc-200 dark:bg-white/[0.04] dark:text-[#F5F5F5] dark:border-white/10 dark:hover:bg-white/[0.08] font-medium text-xs sm:text-sm tracking-wide uppercase transition-all cursor-pointer"
             >
               <span>CONTACT</span>
-              <ArrowDown size={14} className="group-hover:translate-y-0.5 transition-transform text-[#8A8A8A] dark:text-[#8A8A8A] text-zinc-500" />
+              <ArrowDown size={14} className="group-hover:translate-y-0.5 transition-transform text-zinc-600 dark:text-[#8A8A8A]" />
             </MagneticButton>
           </motion.div>
         </div>
@@ -141,14 +141,14 @@ export default function Hero() {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 0.8, delay: 0.9, ease: LUXURY_EASE }}
-        className="flex items-center justify-between border-t border-white/[0.08] dark:border-white/[0.08] border-black/10 pt-6 text-xs font-mono text-[#5A5A5A] dark:text-[#5A5A5A] text-zinc-500"
+        className="flex items-center justify-between border-t border-zinc-200 dark:border-white/[0.08] pt-6 text-xs font-mono text-zinc-500 dark:text-[#5A5A5A]"
       >
         <div className="flex items-center gap-2">
           <span className="inline-block w-1.5 h-1.5 rounded-full bg-sky-500" />
           <span className="tracking-widest uppercase text-[10px]">SCROLL TO EXPLORE</span>
         </div>
         <div className="animate-bounce">
-          <ArrowDown size={14} className="text-[#8A8A8A] dark:text-[#8A8A8A] text-zinc-500" />
+          <ArrowDown size={14} className="text-zinc-500 dark:text-[#8A8A8A]" />
         </div>
       </motion.div>
     </section>

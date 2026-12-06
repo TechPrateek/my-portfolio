@@ -73,7 +73,7 @@ export default function Skills() {
                 }`}
               >
                 <div className="flex items-center justify-between">
-                  <span className="text-[10px] font-mono text-zinc-400 dark:text-[#5A5A5A] uppercase font-medium">
+                  <span className="text-[10px] font-mono text-zinc-500 dark:text-[#5A5A5A] uppercase font-medium">
                     {skill.category.split(" ")[0]}
                   </span>
                   <span
@@ -106,7 +106,7 @@ export default function Skills() {
                   TECH INSPECTOR
                 </span>
               </div>
-              <span className="text-[11px] font-mono text-zinc-400 dark:text-[#5A5A5A]">
+              <span className="text-[11px] font-mono text-zinc-500 dark:text-[#5A5A5A]">
                 {hoveredSkill ? "ACTIVE INSPECTION" : "HOVER ANY SKILL"}
               </span>
             </div>
@@ -123,7 +123,7 @@ export default function Skills() {
                 </div>
 
                 <div className="flex flex-col gap-1.5">
-                  <span className="text-[10px] font-mono uppercase tracking-widest text-zinc-400 dark:text-[#5A5A5A] font-semibold">
+                  <span className="text-[10px] font-mono uppercase tracking-widest text-zinc-500 dark:text-[#5A5A5A] font-semibold">
                     PRIMARY FOCUS
                   </span>
                   <p className="text-xs sm:text-sm text-zinc-800 dark:text-zinc-300 leading-relaxed font-mono">
@@ -132,7 +132,7 @@ export default function Skills() {
                 </div>
 
                 <div className="flex flex-col gap-1.5">
-                  <span className="text-[10px] font-mono uppercase tracking-widest text-zinc-400 dark:text-[#5A5A5A] font-semibold">
+                  <span className="text-[10px] font-mono uppercase tracking-widest text-zinc-500 dark:text-[#5A5A5A] font-semibold">
                     ENGINEERING CONTEXT
                   </span>
                   <p className="text-xs text-zinc-600 dark:text-[#8A8A8A] leading-relaxed">
@@ -142,7 +142,7 @@ export default function Skills() {
 
                 {hoveredSkill.highlightedInProjects.length > 0 && (
                   <div className="flex flex-col gap-2 pt-2 border-t border-zinc-200 dark:border-white/[0.08]">
-                    <span className="text-[10px] font-mono uppercase tracking-widest text-zinc-400 dark:text-[#5A5A5A] font-semibold">
+                    <span className="text-[10px] font-mono uppercase tracking-widest text-zinc-500 dark:text-[#5A5A5A] font-semibold">
                       APPLIED IN FEATURED PROJECTS
                     </span>
                     <div className="flex flex-wrap gap-2">
@@ -160,7 +160,7 @@ export default function Skills() {
                 )}
               </div>
             ) : (
-              <div className="py-12 flex flex-col items-center justify-center text-center gap-3 text-zinc-400 dark:text-[#5A5A5A]">
+              <div className="py-12 flex flex-col items-center justify-center text-center gap-3 text-zinc-500 dark:text-[#5A5A5A]">
                 <Cpu size={32} className="stroke-[1.2] opacity-50" />
                 <p className="text-xs font-mono max-w-xs">
                   Hover or tap any technology card to inspect its real-world implementation, focus areas, and project linkage.

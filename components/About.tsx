@@ -25,15 +25,15 @@ export default function About() {
 
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-6 border-t border-zinc-200 dark:border-white/[0.08]">
             <div className="flex flex-col gap-1">
-              <span className="text-[10px] font-mono uppercase tracking-widest text-zinc-400 dark:text-[#5A5A5A]">DEGREE</span>
+              <span className="text-[10px] font-mono uppercase tracking-widest text-zinc-500 dark:text-[#5A5A5A]">DEGREE</span>
               <span className="text-sm sm:text-base font-semibold text-zinc-900 dark:text-[#F5F5F5]">B.Tech (2024–28)</span>
             </div>
             <div className="flex flex-col gap-1">
-              <span className="text-[10px] font-mono uppercase tracking-widest text-zinc-400 dark:text-[#5A5A5A]">DISCIPLINE</span>
+              <span className="text-[10px] font-mono uppercase tracking-widest text-zinc-500 dark:text-[#5A5A5A]">DISCIPLINE</span>
               <span className="text-sm sm:text-base font-semibold text-zinc-900 dark:text-[#F5F5F5]">Software Eng.</span>
             </div>
             <div className="flex flex-col gap-1">
-              <span className="text-[10px] font-mono uppercase tracking-widest text-zinc-400 dark:text-[#5A5A5A]">ALGORITHMS</span>
+              <span className="text-[10px] font-mono uppercase tracking-widest text-zinc-500 dark:text-[#5A5A5A]">ALGORITHMS</span>
               <span className="text-sm sm:text-base font-semibold text-sky-600 dark:text-sky-400 font-mono">350+ Solved</span>
             </div>
           </div>

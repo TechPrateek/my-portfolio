@@ -35,7 +35,7 @@ export default function Contact() {
   return (
     <section id="contact" className="relative py-28 sm:py-36 px-4 sm:px-8 lg:px-12 max-w-7xl mx-auto overflow-hidden">
       {/* Background dynamic ambient glow */}
-      <div className="pointer-events-none absolute -bottom-20 left-1/2 -translate-x-1/2 w-[600px] h-[600px] rounded-full blur-[140px] bg-gradient-to-t from-sky-500/10 via-white/[0.02] to-transparent opacity-40 dark:opacity-40 opacity-20" />
+      <div className="pointer-events-none absolute -bottom-20 left-1/2 -translate-x-1/2 w-[600px] h-[600px] rounded-full blur-[140px] bg-gradient-to-t from-sky-500/10 via-white/[0.02] to-transparent opacity-20 dark:opacity-40" />
 
       {/* Section Header */}
       <div className="flex items-center gap-3 mb-10 sm:mb-16">
@@ -88,7 +88,7 @@ export default function Contact() {
 
           {/* Direct External Profiles */}
           <div className="flex flex-col gap-3 pt-6 border-t border-zinc-200 dark:border-white/[0.08]">
-            <span className="text-[10px] font-mono uppercase tracking-widest text-zinc-400 dark:text-[#5A5A5A] font-semibold">
+            <span className="text-[10px] font-mono uppercase tracking-widest text-zinc-500 dark:text-[#5A5A5A] font-semibold">
               CONNECTED PLATFORMS
             </span>
             <div className="flex flex-wrap gap-3">
@@ -139,7 +139,7 @@ export default function Contact() {
                 <Sparkles size={14} className="text-sky-500 dark:text-sky-400" />
                 SEND A MESSAGE
               </span>
-              <span className="text-[11px] font-mono text-zinc-400 dark:text-[#5A5A5A]">RESPONSE: &lt; 24H</span>
+              <span className="text-[11px] font-mono text-zinc-500 dark:text-[#5A5A5A]">RESPONSE: &lt; 24H</span>
             </div>
 
             <form onSubmit={handleSendMessage} className="flex flex-col gap-4">

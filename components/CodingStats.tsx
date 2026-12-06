@@ -85,7 +85,7 @@ export default function CodingStats() {
             className="group relative flex flex-col justify-between p-8 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#101010]/90 border border-zinc-200 dark:border-white/[0.08] hover:border-zinc-300 dark:hover:border-white/20 transition-all duration-500 shadow-[0_4px_24px_rgba(0,0,0,0.04)] dark:shadow-[0_10px_30px_rgba(0,0,0,0.5)]"
           >
             <div className="flex items-center justify-between mb-8">
-              <span className="text-[10px] font-mono uppercase tracking-widest text-zinc-400 dark:text-[#5A5A5A]">
+              <span className="text-[10px] font-mono uppercase tracking-widest text-zinc-500 dark:text-[#5A5A5A]">
                 {stat.sublabel}
               </span>
               {stat.id === "max-rating" ? (
@@ -118,7 +118,7 @@ export default function CodingStats() {
           <span className="text-xs font-mono uppercase tracking-widest text-zinc-600 dark:text-[#8A8A8A]">
             VERIFIED COMPETITIVE & CODING PROFILES
           </span>
-          <span className="text-[11px] font-mono text-zinc-400 dark:text-[#5A5A5A]">
+          <span className="text-[11px] font-mono text-zinc-500 dark:text-[#5A5A5A]">
             DIRECT VERIFICATION
           </span>
         </div>
@@ -172,7 +172,7 @@ export default function CodingStats() {
                 <Zap size={13} className="text-sky-500 dark:text-sky-400" />
                 <span className="text-zinc-800 dark:text-zinc-300">{platform.name}</span>
               </div>
-              <span className="text-[11px] text-zinc-400 dark:text-[#5A5A5A]">{platform.badge}</span>
+              <span className="text-[11px] text-zinc-500 dark:text-[#5A5A5A]">{platform.badge}</span>
             </div>
           ))}
         </div>

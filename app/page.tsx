@@ -19,7 +19,7 @@ export default function Home() {
   const [loaderFinished, setLoaderFinished] = useState(false);
 
   return (
-    <main className="relative min-h-screen bg-[#080808] text-[#F5F5F5] overflow-x-hidden">
+    <main className="relative min-h-screen bg-[#FAFAFA] dark:bg-[#080808] text-zinc-950 dark:text-[#F5F5F5] overflow-x-hidden transition-colors duration-300">
       {/* 1. Cinematic Entrance Loading Experience */}
       <CinematicLoader onComplete={() => setLoaderFinished(true)} />
 

@@ -553,7 +553,7 @@ export default function InteractiveSandbox() {
                   For every node \(X\), all values in left subtree are strictly &lt; X, and all values in right subtree are strictly &gt; X. Search complexity is proportional to tree height: O(h) = O(log N) for balanced BSTs.
                 </p>
                 <div className="p-3 rounded-xl bg-white dark:bg-black/40 border border-zinc-200 dark:border-white/5 flex flex-col gap-1 text-zinc-800 dark:text-zinc-300 shadow-sm dark:shadow-none">
-                  <span className="text-[10px] text-zinc-400 dark:text-[#5A5A5A] font-semibold">PATHWAY RECORD</span>
+                  <span className="text-[10px] text-zinc-500 dark:text-[#5A5A5A] font-semibold">PATHWAY RECORD</span>
                   <span>Visited Nodes: [{visitedTreeNodes.map((id) => TREE_NODES[id].val).join(" ➔ ") || "Root"}]</span>
                 </div>
               </div>
@@ -646,7 +646,7 @@ export default function InteractiveSandbox() {
                 <span className="w-2.5 h-2.5 rounded-full bg-green-500/80" />
                 <span className="ml-2 text-zinc-700 dark:text-zinc-400 font-medium">prateek-shell — v2.4 (x86_64)</span>
               </div>
-              <span className="text-[10px] text-zinc-400 dark:text-[#5A5A5A]">Type &apos;help&apos; for commands</span>
+              <span className="text-[10px] text-zinc-500 dark:text-[#5A5A5A]">Type &apos;help&apos; for commands</span>
             </div>
 
             {/* Terminal Transcript Area */}

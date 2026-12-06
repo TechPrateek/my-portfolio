@@ -109,11 +109,11 @@ export default function ProjectCard({ project, index, onOpenModal }: ProjectCard
 
                 <div className="grid grid-cols-2 gap-2 text-xs font-mono text-zinc-600 dark:text-[#8A8A8A]">
                   <div className="p-2.5 rounded-lg bg-zinc-50 dark:bg-black/40 border border-zinc-200 dark:border-white/5 flex flex-col">
-                    <span className="text-[10px] text-zinc-400 dark:text-[#5A5A5A]">TRANSACTION EVAL</span>
+                    <span className="text-[10px] text-zinc-500 dark:text-[#5A5A5A]">TRANSACTION EVAL</span>
                     <span className="text-zinc-900 dark:text-zinc-300 font-medium">₹14,500 • UPI Fast</span>
                   </div>
                   <div className="p-2.5 rounded-lg bg-zinc-50 dark:bg-black/40 border border-zinc-200 dark:border-white/5 flex flex-col">
-                    <span className="text-[10px] text-zinc-400 dark:text-[#5A5A5A]">GRAPH CLUSTERING</span>
+                    <span className="text-[10px] text-zinc-500 dark:text-[#5A5A5A]">GRAPH CLUSTERING</span>
                     <span className="text-zinc-900 dark:text-zinc-300 font-medium">0 Fraud Nodes Linked</span>
                   </div>
                 </div>
@@ -141,11 +141,11 @@ export default function ProjectCard({ project, index, onOpenModal }: ProjectCard
 
                 <div className="grid grid-cols-2 gap-2 text-xs font-mono text-zinc-600 dark:text-[#8A8A8A]">
                   <div className="p-2.5 rounded-lg bg-zinc-50 dark:bg-black/40 border border-zinc-200 dark:border-white/5 flex flex-col">
-                    <span className="text-[10px] text-zinc-400 dark:text-[#5A5A5A]">BFS GRAPH TOPOLOGY</span>
+                    <span className="text-[10px] text-zinc-500 dark:text-[#5A5A5A]">BFS GRAPH TOPOLOGY</span>
                     <span className="text-zinc-900 dark:text-zinc-300 font-medium">6 Coordinated Accounts</span>
                   </div>
                   <div className="p-2.5 rounded-lg bg-zinc-50 dark:bg-black/40 border border-zinc-200 dark:border-white/5 flex flex-col">
-                    <span className="text-[10px] text-zinc-400 dark:text-[#5A5A5A]">10D ML ATTRIBUTION</span>
+                    <span className="text-[10px] text-zinc-500 dark:text-[#5A5A5A]">10D ML ATTRIBUTION</span>
                     <span className="text-zinc-900 dark:text-zinc-300 font-medium">Burst Velocity + Shared IP</span>
                   </div>
                 </div>
@@ -173,11 +173,11 @@ export default function ProjectCard({ project, index, onOpenModal }: ProjectCard
 
                 <div className="grid grid-cols-2 gap-2 text-xs font-mono text-zinc-600 dark:text-[#8A8A8A]">
                   <div className="p-2.5 rounded-lg bg-zinc-50 dark:bg-black/40 border border-zinc-200 dark:border-white/5 flex flex-col">
-                    <span className="text-[10px] text-zinc-400 dark:text-[#5A5A5A]">GEMINI vs DEEPSEEK</span>
+                    <span className="text-[10px] text-zinc-500 dark:text-[#5A5A5A]">GEMINI vs DEEPSEEK</span>
                     <span className="text-zinc-900 dark:text-zinc-300 font-medium">TTFT: 142ms • $0.0004/turn</span>
                   </div>
                   <div className="p-2.5 rounded-lg bg-zinc-50 dark:bg-black/40 border border-zinc-200 dark:border-white/5 flex flex-col">
-                    <span className="text-[10px] text-zinc-400 dark:text-[#5A5A5A]">JAILBREAK STRESS</span>
+                    <span className="text-[10px] text-zinc-500 dark:text-[#5A5A5A]">JAILBREAK STRESS</span>
                     <span className="text-zinc-900 dark:text-zinc-300 font-medium">0 Delimiter Leakage</span>
                   </div>
                 </div>
@@ -205,11 +205,11 @@ export default function ProjectCard({ project, index, onOpenModal }: ProjectCard
 
                 <div className="grid grid-cols-2 gap-2 text-xs font-mono text-zinc-600 dark:text-[#8A8A8A]">
                   <div className="p-2.5 rounded-lg bg-zinc-50 dark:bg-black/40 border border-zinc-200 dark:border-white/5 flex flex-col">
-                    <span className="text-[10px] text-zinc-400 dark:text-[#5A5A5A]">PRESCRIPTION</span>
+                    <span className="text-[10px] text-zinc-500 dark:text-[#5A5A5A]">PRESCRIPTION</span>
                     <span className="text-zinc-900 dark:text-zinc-300 font-medium">Cervical Mobility & Stretches</span>
                   </div>
                   <div className="p-2.5 rounded-lg bg-zinc-50 dark:bg-black/40 border border-zinc-200 dark:border-white/5 flex flex-col">
-                    <span className="text-[10px] text-zinc-400 dark:text-[#5A5A5A]">COMPLIANCE</span>
+                    <span className="text-[10px] text-zinc-500 dark:text-[#5A5A5A]">COMPLIANCE</span>
                     <span className="text-zinc-900 dark:text-zinc-300 font-medium">14-Day Streak • Active</span>
                   </div>
                 </div>
@@ -237,11 +237,11 @@ export default function ProjectCard({ project, index, onOpenModal }: ProjectCard
 
                 <div className="grid grid-cols-2 gap-2 text-xs font-mono text-zinc-600 dark:text-[#8A8A8A]">
                   <div className="p-2.5 rounded-lg bg-zinc-50 dark:bg-black/40 border border-zinc-200 dark:border-white/5 flex flex-col">
-                    <span className="text-[10px] text-zinc-400 dark:text-[#5A5A5A]">USER LAT/LONG</span>
+                    <span className="text-[10px] text-zinc-500 dark:text-[#5A5A5A]">USER LAT/LONG</span>
                     <span className="text-zinc-900 dark:text-zinc-300 font-medium">28.6139° N, 77.2090° E</span>
                   </div>
                   <div className="p-2.5 rounded-lg bg-zinc-50 dark:bg-black/40 border border-zinc-200 dark:border-white/5 flex flex-col">
-                    <span className="text-[10px] text-zinc-400 dark:text-[#5A5A5A]">NEAREST MECHANIC</span>
+                    <span className="text-[10px] text-zinc-500 dark:text-[#5A5A5A]">NEAREST MECHANIC</span>
                     <span className="text-zinc-900 dark:text-zinc-300 font-medium">1.2 km away • 4 min</span>
                   </div>
                 </div>
@@ -261,7 +261,7 @@ export default function ProjectCard({ project, index, onOpenModal }: ProjectCard
           <div className="grid grid-cols-3 gap-2 border-t border-zinc-200 dark:border-white/[0.08] pt-4 text-center">
             {project.metrics.map((m, i) => (
               <div key={i} className="flex flex-col">
-                <span className="text-[10px] font-mono text-zinc-400 dark:text-[#5A5A5A] uppercase">{m.label}</span>
+                <span className="text-[10px] font-mono text-zinc-500 dark:text-[#5A5A5A] uppercase">{m.label}</span>
                 <span className="text-xs font-mono font-semibold text-zinc-950 dark:text-[#F5F5F5]">{m.value}</span>
               </div>
             ))}
@@ -273,7 +273,7 @@ export default function ProjectCard({ project, index, onOpenModal }: ProjectCard
           <div className="flex flex-col gap-4">
             {/* Project Index Number */}
             <div className="flex items-center justify-between">
-              <span className="text-2xl sm:text-3xl font-mono font-light tracking-tighter text-zinc-400 dark:text-[#5A5A5A] group-hover:text-zinc-950 dark:group-hover:text-white transition-colors duration-500">
+              <span className="text-2xl sm:text-3xl font-mono font-light tracking-tighter text-zinc-500 dark:text-[#5A5A5A] group-hover:text-zinc-950 dark:group-hover:text-white transition-colors duration-500">
                 {project.num}
               </span>
               <div className="flex items-center gap-2">

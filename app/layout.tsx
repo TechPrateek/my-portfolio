@@ -74,8 +74,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${geistSans.variable} ${geistMono.variable} dark scroll-smooth`}>
-      <body className="antialiased selection:bg-sky-500/30 selection:text-white bg-noise">
+    <html lang="en" suppressHydrationWarning className={`${geistSans.variable} ${geistMono.variable} dark scroll-smooth`}>
+      <body className="antialiased selection:bg-sky-500/30 selection:text-zinc-950 dark:selection:text-white bg-[#FAFAFA] dark:bg-[#080808] text-zinc-950 dark:text-[#F5F5F5] bg-noise">
         <ThemeProvider>
           <SmoothScroll>
             <CustomCursor />

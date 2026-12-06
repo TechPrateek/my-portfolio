@@ -27,7 +27,7 @@ export default function Achievements() {
             }`}
           >
             <div className="flex items-center justify-between mb-6">
-              <span className="text-[10px] font-mono uppercase tracking-widest text-zinc-400 dark:text-[#5A5A5A]">
+              <span className="text-[10px] font-mono uppercase tracking-widest text-zinc-500 dark:text-[#5A5A5A]">
                 {item.category}
               </span>
               {item.highlight ? (
