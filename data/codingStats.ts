@@ -67,7 +67,7 @@ export const platformProfiles: PlatformProfile[] = [
     name: "GitHub",
     handle: "@TechPrateek",
     url: "https://github.com/TechPrateek",
-    badge: "7 Live Deployments",
+    badge: "5 Live Deployments",
     stats: "Full-Stack, AI & Cloud",
     category: "Professional",
     iconName: "GitHub",

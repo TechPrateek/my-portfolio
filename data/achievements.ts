@@ -38,10 +38,10 @@ export const achievements: Achievement[] = [
   },
   {
     id: "live-systems",
-    metric: "07",
+    metric: "05",
     unit: "LIVE",
     title: "Production Cloud Deployments",
-    detail: "Shipped full-stack AI, AWS Serverless, WebSocket real-time, and FinTech platforms across Vercel, Render & AWS.",
+    detail: "Shipped full-stack AI, AWS Serverless, WebSocket real-time, and healthcare platforms across Vercel, Render & AWS.",
     category: "Architecture",
     highlight: false,
   },

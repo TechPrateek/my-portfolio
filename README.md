@@ -35,31 +35,19 @@ Real-time cricket match centre with WebSocket ball-by-ball streaming (`ws` recon
 - **Repo:** [github.com/TechPrateek/KrikbuzzLive](https://github.com/TechPrateek/KrikbuzzLive)
 - **Tech:** `React` `JavaScript` `Node.js` `Express` `WebSockets` `PostgreSQL` `Cloudflare AI` `Gemini API`
 
-### 3. PayPilot AI
-Real-time FinTech payment risk intelligence platform using LightGBM, behavioral velocity metrics, interactive Graph ML connection maps, and a 7-scenario payment simulator.
-- **Live:** [paypilotai.vercel.app](https://paypilotai.vercel.app/)
-- **Repo:** [github.com/TechPrateek/paypilotai](https://github.com/TechPrateek/paypilotai)
-- **Tech:** `Next.js` `TypeScript` `Python` `FastAPI` `LightGBM` `PostgreSQL` `Prisma` `Tailwind CSS`
-
-### 4. ScamGuard AI (`Razorpay AI Buildathon 2026`)
+### 3. ScamGuard AI (`Razorpay AI Buildathon 2026`)
 Hybrid AI defense system uniting multi-hop BFS graph clustering, 10-dimensional Logistic Regression attribution, deterministic policy guardrails, and plain-English AI fraud briefings.
 - **Live:** [scamguardai.vercel.app](https://scamguardai.vercel.app/)
 - **Repo:** [github.com/TechPrateek/ScamGuardAi](https://github.com/TechPrateek/ScamGuardAi)
 - **Tech:** `Next.js` `React 19` `TypeScript` `Scikit-Learn` `Graph ML` `Tailwind CSS`
 
-### 5. LLM Reliability Lab (`Hack Devengers 2.0`)
-Enterprise AI model stress-testing, hallucination detection, and security red-teaming arena generating composite Model Reliability Index (MRI™) scores and NIST AI RMF / EU AI Act nutrition labels.
-- **Live:** [llm-reliability-lab-seven.vercel.app](https://llm-reliability-lab-seven.vercel.app/)
-- **Repo:** [github.com/TechPrateek/LLM-Reliability-Lab](https://github.com/TechPrateek/LLM-Reliability-Lab)
-- **Tech:** `React 19` `Next.js` `TypeScript` `Tailwind CSS v4` `Google Gemini API` `LLM Evals`
-
-### 6. PhysioConnect
+### 4. PhysioConnect
 Digital clinical physiotherapy & tele-rehabilitation workflow platform with treatment recovery tracking, Better-Auth, and Razorpay payments.
 - **Live:** [physioconnect-xi.vercel.app](https://physioconnect-xi.vercel.app/)
 - **Repo:** [github.com/TechPrateek/physioconnect](https://github.com/TechPrateek/physioconnect)
 - **Tech:** `Next.js` `TypeScript` `Prisma` `PostgreSQL` `Better-Auth` `Razorpay` `Tailwind CSS`
 
-### 7. MechOnWay
+### 5. MechOnWay
 On-demand roadside assistance platform with GPS geolocation capture and proximity-based mechanic dispatching deployed on AWS Amplify.
 - **Live:** [main.d1vqbdcnkkxe6z.amplifyapp.com](https://main.d1vqbdcnkkxe6z.amplifyapp.com/)
 - **Repo:** [github.com/TechPrateek/MechOnWay](https://github.com/TechPrateek/MechOnWay)

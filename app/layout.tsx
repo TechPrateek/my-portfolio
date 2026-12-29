@@ -37,7 +37,6 @@ export const metadata: Metadata = {
     "WebSockets",
     "KisanShield AI",
     "Krikbuzz Live",
-    "PayPilot AI",
     "ScamGuard AI",
     "PhysioConnect",
     "MechOnWay",
