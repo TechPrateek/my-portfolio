@@ -19,8 +19,82 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    id: "paypilotai",
+    id: "kisanshieldai",
     num: "01",
+    title: "KISANSHIELD AI",
+    category: "AgriTech / AWS Serverless Weather Intelligence",
+    tagline: "Bilingual (English / Hindi) crop-stage weather risk intelligence & offline-first PWA for Indian farmers.",
+    description:
+      "Built for AWS Winter Hacks 2026, KisanShield AI translates hyper-local forecasts into stage-aware weather exposure alerts across 8 major Indian crops with Amazon Bedrock guidance and offline PWA caching.",
+    longDescription:
+      "Smallholder farmers face crop losses from frost, terminal heat stress, unseasonal rainfall, and lodging winds that generic weather apps ignore. KisanShield AI pairs a React/TypeScript offline-first Progressive Web App with an AWS Serverless backend (API Gateway, AWS Lambda Node.js 22 arm64, DynamoDB, Amazon Bedrock Nova Lite with deterministic fallback, and optional SNS/EventBridge alerts) to monitor multi-plot farms in English and Hindi with voice summaries.",
+    features: [
+      "Crop Risk Engine evaluating 8 crops (Wheat, Rice, Potato, Mustard, etc.) across 5 growth stages",
+      "Zero-refresh bilingual English / Hindi (Devanagari) UI with Web Speech API voice input & summaries",
+      "Hyper-local 7-day weather & 24-hour forecast charts via Open-Meteo Geocoding & GPS",
+      "Multi-plot My Farms tracker backed by localStorage Guest Mode & DynamoDB Cloud Mode",
+      "Farming Assistant powered by Amazon Bedrock (Nova Lite) with deterministic local fallback",
+      "Offline-first PWA with Service Worker app-shell caching, Low-Data Mode & LIVE/CACHED/DEMO states",
+      "Side-by-side Crop Exposure Comparison & hypothetical Weather Risk Simulator",
+    ],
+    architectureHighlights: [
+      "AWS Serverless SAM infrastructure: API Gateway + Node.js 22 arm64 Lambda handlers",
+      "Amazon DynamoDB PAY_PER_REQUEST tables for isolated farm plots and alert state",
+      "Amazon Bedrock Converse API integration with rule-based agrometeorological fallback",
+      "React + Vite + Tailwind CSS PWA with resilient rural network caching and reconnect retries",
+    ],
+    techStack: ["React", "TypeScript", "Vite", "Tailwind CSS", "AWS Lambda", "DynamoDB", "Amazon Bedrock", "PWA"],
+    liveUrl: "https://kishanshieldai.vercel.app",
+    githubUrl: "https://github.com/TechPrateek/KisanShieldAi",
+    year: "2026",
+    accentGlow: "rgba(34, 197, 94, 0.18)",
+    featured: true,
+    metrics: [
+      { label: "Crops × Stages", value: "8 × 5 Matrix" },
+      { label: "Languages", value: "EN + HI Voice" },
+      { label: "Backend", value: "AWS Serverless" },
+    ],
+  },
+  {
+    id: "krikbuzzlive",
+    num: "02",
+    title: "KRIKBUZZ LIVE",
+    category: "Real-Time Sports / WebSockets & AI Commentary",
+    tagline: "Real-time cricket match centre with WebSocket ball-by-ball streaming, predictions, AI commentary & Web Push alerts.",
+    description:
+      "A high-concurrency live match platform delivering ball-by-ball WebSocket updates with gap-free reconnect replay, over predictions, rate-limited fan chat, and dual-provider AI commentary.",
+    longDescription:
+      "Krikbuzz Live engineers real-time sports fan engagement from scratch without heavy ORMs. Powered by an Express + WebSocket (ws) hub and Neon PostgreSQL, it streams live deliveries every 3 seconds with sequence-based reconnect replay, scores automated over predictions, moderates fan chat with AI, generates grounded commentary with Cloudflare Workers AI / Google Gemini failover, and delivers VAPID Web Push wicket alerts. Verified under a 50-client sustained 5-minute WebSocket load test with 4,946/4,946 deliveries (100% delivery, 0 duplicates, 133 ms avg latency).",
+    features: [
+      "Live ball-by-ball WebSocket hub (ws) with sequence-based gap-free reconnect replay",
+      "Over Predictions & Leaderboard with automatic scoring on over completion (10/3/0 pts)",
+      "Dual-provider AI Ball Commentary with PostgreSQL caching & Cloudflare AI / Gemini failover",
+      "Grounded 'Ask the Match' Q&A strictly from PostgreSQL match facts + voice input/read-aloud",
+      "Rate-limited Fan Chat (5 msgs/10s) with whole-word filtering & AI abuse moderation",
+      "Automated 3-bullet Innings Summaries & opt-in VAPID Web Push wicket alerts",
+      "Installable offline PWA shell caching the latest public scorecard",
+    ],
+    architectureHighlights: [
+      "Node.js + Express + ws WebSocket fan-out hub load-tested at 50 concurrent clients (100% delivery)",
+      "Raw SQL / pg driver on Neon PostgreSQL with JWT auth and zero-ORM low-latency queries",
+      "Resilient AI router using native fetch + AbortController across Cloudflare Workers AI & Gemini",
+      "React 18 + Vite 5 frontend with build-time Service Worker and Web Push subscription manager",
+    ],
+    techStack: ["React", "JavaScript", "Node.js", "Express", "WebSockets", "PostgreSQL", "Cloudflare AI", "Gemini API"],
+    liveUrl: "https://frontend-sandy-zeta-affiiuywfj.vercel.app",
+    githubUrl: "https://github.com/TechPrateek/KrikbuzzLive",
+    year: "2026",
+    accentGlow: "rgba(16, 185, 129, 0.18)",
+    featured: true,
+    metrics: [
+      { label: "Load Test", value: "50 Clients 100%" },
+      { label: "Avg Latency", value: "133 ms WS" },
+      { label: "AI Failover", value: "CF + Gemini" },
+    ],
+  },
+  {
+    id: "paypilotai",
+    num: "03",
     title: "PAYPILOT AI",
     category: "FinTech / AI Fraud & Risk Engine",
     tagline: "Intelligent real-time payment risk scoring and fraud prevention platform with Graph ML.",
@@ -46,7 +120,7 @@ export const projects: Project[] = [
     techStack: ["Next.js", "TypeScript", "Python", "FastAPI", "LightGBM", "PostgreSQL", "Prisma", "Tailwind CSS"],
     liveUrl: "https://paypilotai.vercel.app",
     githubUrl: "https://github.com/TechPrateek/paypilotai",
-    year: "2025",
+    year: "2026",
     accentGlow: "rgba(56, 189, 248, 0.18)",
     featured: true,
     metrics: [
@@ -57,7 +131,7 @@ export const projects: Project[] = [
   },
   {
     id: "scamguardai",
-    num: "02",
+    num: "04",
     title: "SCAMGUARD AI",
     category: "AI Risk Intelligence & Abuse Ring Sentinel",
     tagline: "Hybrid AI defense system uniting graph topology, machine learning, and explainable AI to crush organized payment syndicates.",
@@ -94,7 +168,7 @@ export const projects: Project[] = [
   },
   {
     id: "llmreliabilitylab",
-    num: "03",
+    num: "05",
     title: "LLM RELIABILITY LAB",
     category: "Enterprise AI Model Evaluation & Red-Teaming",
     tagline: "Enterprise AI Model Stress-Testing, Hallucination Detection & Security Red-Teaming Arena.",
@@ -131,7 +205,7 @@ export const projects: Project[] = [
   },
   {
     id: "physioconnect",
-    num: "04",
+    num: "06",
     title: "PHYSIOCONNECT",
     category: "Healthcare / Physiotherapy Platform",
     tagline: "Digital workflow and tele-rehabilitation system connecting therapists & patients.",
@@ -168,7 +242,7 @@ export const projects: Project[] = [
   },
   {
     id: "mechonway",
-    num: "05",
+    num: "07",
     title: "MECHONWAY",
     category: "Roadside Assistance Platform",
     tagline: "On-demand breakdown assistance with real-time geospatial mechanic dispatching.",

@@ -177,13 +177,13 @@ export default function InteractiveSandbox() {
         output = "Prateek Yadav — B.Tech Computer Science student, Software Engineer, Competitive Programmer & Problem Solver.";
         break;
       case "skills":
-        output = "Languages: C++, TypeScript, JavaScript, Java, Python | Backend: Next.js, Node.js, PostgreSQL, Prisma | Core: DSA, OOP, Git";
+        output = "Languages: C++, TypeScript, JavaScript, Python, Java | Stack: Next.js, React, Node.js, FastAPI, PostgreSQL, Prisma | Cloud: AWS Lambda, DynamoDB, Bedrock, WebSockets, PWAs";
         break;
       case "dsa":
-        output = "LeetCode: 190+ Solved (1548 Peak Rating) | Total: 350+ Problems across LeetCode, Codolio, Codeforces, GFG.";
+        output = "LeetCode: 344 Solved (1566 Contest Rating, 23 Contests) | Total: 500+ Problems across LeetCode, Codolio, GFG, CodeChef.";
         break;
       case "projects":
-        output = "1. PayPilot AI (FinTech Risk & Graph ML) | 2. ScamGuardAi (Abuse-Ring Sentinel & 10D ML) | 3. LLM Reliability Lab (AI Red-Teaming Arena) | 4. PhysioConnect (Healthcare Tele-Rehab) | 5. MechOnWay (Geo-Dispatch Platform)";
+        output = "1. KisanShield AI (AWS Serverless AgriTech PWA) | 2. Krikbuzz Live (WebSocket Match Hub & AI) | 3. PayPilot AI (FinTech Risk & Graph ML) | 4. ScamGuardAi (Abuse-Ring Sentinel) | 5. LLM Reliability Lab | 6. PhysioConnect | 7. MechOnWay";
         break;
       case "education":
         output = "B.Tech in Computer Science & Engineering (2024–2028) at Galgotias College of Engineering and Technology.";

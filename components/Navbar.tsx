@@ -22,7 +22,7 @@ const TOP_NAV_SOCIALS = [
     name: "LeetCode",
     url: "https://leetcode.com/u/TechPrateek",
     icon: LeetCodeIcon,
-    title: "190+ LeetCode (1548 Rating)",
+    title: "344 LeetCode Solved (1566 Rating)",
     accentHover: "hover:text-amber-600 dark:hover:text-amber-400 hover:border-amber-500/40 dark:hover:border-amber-400/40",
   },
   {

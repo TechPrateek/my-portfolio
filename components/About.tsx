@@ -34,7 +34,7 @@ export default function About() {
             </div>
             <div className="flex flex-col gap-1">
               <span className="text-[10px] font-mono uppercase tracking-widest text-zinc-500 dark:text-[#5A5A5A]">ALGORITHMS</span>
-              <span className="text-sm sm:text-base font-semibold text-sky-600 dark:text-sky-400 font-mono">350+ Solved</span>
+              <span className="text-sm sm:text-base font-semibold text-sky-600 dark:text-sky-400 font-mono">500+ Solved</span>
             </div>
           </div>
         </div>
@@ -49,7 +49,7 @@ export default function About() {
 
           <ScrollReveal delay={0.3}>
             <p className="text-sm sm:text-base text-zinc-600 dark:text-[#8A8A8A] leading-relaxed font-normal">
-              Whether architecting full-stack systems like real-time FinTech AI fraud engines or optimizing algorithmic solutions under strict contest time limits, the goal remains identical: clean code, provable correctness, and deliberate design.
+              Whether architecting AWS serverless platforms, real-time WebSocket hubs, FinTech AI fraud engines, or optimizing algorithmic solutions under strict contest time limits, the goal remains identical: clean code, provable correctness, and deliberate design.
             </p>
           </ScrollReveal>
 
